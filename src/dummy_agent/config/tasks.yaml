@@ -1,0 +1,29 @@
+faq_task:
+  description: >
+    Explain how Swappay coupon swapping, redemption,
+    and exchanges work for the user.
+  expected_output: >
+    user friendly explanation of of swappay features
+  agent: supporter_agent
+
+validate_coupon_task:
+  description: >
+    Validate whether a coupon redemption or exchange is allowed
+    according to Swappay rules.
+  expected_output: >
+    Approval or rejection message with reasoning.
+  agent: policy_agent
+
+redeem_coupon_task:
+  description: >
+    Simulate coupon redemption after validation approval.
+  expected_output: >
+    Coupon redeemed successfully confirmation.
+  agent: operations_agent
+
+exchange_coupon_task:
+  description: >
+    Simulate coupon exchange between two users after policy checks.
+  expected_output: >
+    Coupon exchange success message.
+  agent: operations_agent
